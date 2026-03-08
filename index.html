@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silly Quiz Machine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-bubble bubble-a"></div>
+  <div class="bg-bubble bubble-b"></div>
+  <div class="bg-bubble bubble-c"></div>
+
+  <main class="quiz-wrap">
+    <p class="eyebrow">Warning: scientifically unserious</p>
+    <h1>Silly Personality Quiz</h1>
+    <p class="subtitle">Answer 3 ridiculous questions and discover your internet destiny.</p>
+
+    <section class="quiz-card" id="quizCard">
+      <div class="progress-row">
+        <span id="progressText">Question 1 of 3</span>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+
+      <h2 id="questionText"></h2>
+      <div id="options" class="options"></div>
+
+      <div id="result" class="result hidden" aria-live="polite">
+        <p class="result-label">You are officially:</p>
+        <p class="result-title" id="resultTitle"></p>
+        <button id="restartBtn" type="button">Play Again</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
